@@ -1,0 +1,203 @@
+{
+  "info": {
+    "_postman_id": "baf9b05f-c6bd-4a93-9440-343c10dfb3a9",
+    "name": "Eventhub API Tests",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "60960714",
+    "_collection_link": "https://go.postman.co/collection/60960714-baf9b05f-c6bd-4a93-9440-343c10dfb3a9?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Retrieve All Events",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/events/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "events",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Creates New Event",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"Postman Testing Conference\",\r\n  \"description\": \"Testing EventHub API using Postman.\",\r\n  \"category\": 1,\r\n  \"organizer\": 1,\r\n  \"attendees\": [],\r\n  \"price\": \"35.00\",\r\n  \"max_capacity\": 100,\r\n  \"date\": \"2027-05-20T09:00:00Z\",\r\n  \"is_active\": true\r\n}\r\n ",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/events/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "events",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "PUT -Update Event",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"Updated Postman Conference\",\r\n  \"description\": \"Updated event details using Postman.\",\r\n  \"category\": 1,\r\n  \"organizer\": 1,\r\n  \"attendees\": [],\r\n  \"price\": \"40.00\",\r\n  \"max_capacity\": 100,\r\n  \"date\": \"2027-05-20T09:00:00Z\",\r\n  \"is_active\": true\r\n}\r\n ",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/events/2/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "events",
+            "2",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Delete Event",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"Postman Testing Conference\",\r\n  \"description\": \"Testing EventHub API using Postman.\",\r\n  \"category\": 1,\r\n  \"organizer\": 1,\r\n  \"attendees\": [],\r\n  \"price\": \"35.00\",\r\n  \"max_capacity\": 100,\r\n  \"date\": \"2027-05-20T09:00:00Z\",\r\n  \"is_active\": true\r\n}\r\n ",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/events/2/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "events",
+            "2",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Test Invalid Event",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/events/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "events",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Test Event Not Found",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/events/999999/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "events",
+            "999999",
+            ""
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
